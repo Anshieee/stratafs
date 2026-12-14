@@ -54,7 +54,7 @@ StrataFS is part of the Neul Labs command-line & filesystem toolchain:
 
 | Project | What it does |
 |---------|--------------|
-| [stout](https://github.com/neul-labs/stout) | A drop-in replacement for the Homebrew CLI that's 10-100x faster. |
+| [stout](https://github.com/neul-labs/stout) | A fast, Rust-based drop-in replacement for the Homebrew CLI. |
 | [recurl](https://github.com/neul-labs/recurl) | curl that just works — drop-in replacement with automatic anti-bot bypass. |
 | [rewget](https://github.com/neul-labs/rewget) | wget, but it works everywhere. |
 

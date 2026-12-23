@@ -1,0 +1,56 @@
+name: Bug report
+description: Something in StrataFS does not work as documented
+labels: ["bug"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Thanks for reporting. Do not attach private documents; reproduce with a small sample file.
+        Security issues go through private vulnerability reporting (see SECURITY.md), not here.
+  - type: textarea
+    id: what
+    attributes:
+      label: What happened
+      description: What you ran, what you expected, and what you got instead.
+    validations:
+      required: true
+  - type: textarea
+    id: repro
+    attributes:
+      label: Steps to reproduce
+      description: Commands, config (redact credentials) and a sample file if parsing is involved.
+    validations:
+      required: true
+  - type: textarea
+    id: logs
+    attributes:
+      label: Logs or error output
+      render: text
+  - type: dropdown
+    id: area
+    attributes:
+      label: Area
+      options:
+        - Ingest / indexing queue
+        - Parsers / chunking
+        - Embeddings / vector search
+        - Full-text search
+        - REST API
+        - MCP server
+        - Storage backends (local, S3, SharePoint, Drive, Jira)
+        - FUSE / WinFsp mount
+        - Desktop app
+        - Install / packaging
+        - Docs
+    validations:
+      required: true
+  - type: input
+    id: version
+    attributes:
+      label: Version or commit
+    validations:
+      required: true
+  - type: input
+    id: platform
+    attributes:
+      label: OS and architecture

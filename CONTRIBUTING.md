@@ -80,6 +80,24 @@ Open work for this project is on the Neul Labs public roadmap board: https://git
 - `help wanted`: the maintainers would welcome a contribution
 - `agent-ready`: names the files involved and has "Done when" criteria, so it suits a coding agent
 
-Comment on an issue to claim it before you start, so nobody duplicates the work. Ask questions in this repository's [Q&A discussions](https://github.com/neul-labs/stratafs/discussions/categories/q-a).
+**Claiming work:** comment "I'd like to take this" on the issue. If nobody else has claimed it, it is yours. If there is no pull request or update within 7 days, the issue is released and someone else may pick it up (just comment again if you need more time). Keep one pull request per issue and link it with `Fixes #N`.
+
+Quick links: [good first issues](https://github.com/neul-labs/stratafs/issues?q=is%3Aissue+is%3Aopen+label%3A%22good+first+issue%22) · [help wanted](https://github.com/neul-labs/stratafs/issues?q=is%3Aissue+is%3Aopen+label%3A%22help+wanted%22) · [agent-ready](https://github.com/neul-labs/stratafs/issues?q=is%3Aissue+is%3Aopen+label%3Aagent-ready). StrataFS issues carry the `track: agent-infra` label; other projects on the same track are ormai, memorg, mcp-pay and fastworker.
+
+## Before you open a pull request
+
+Run what CI runs:
+
+```bash
+go vet ./...
+go test -tags fts5 -race ./...      # or: make test
+gofmt -l pkg cmd internal           # must print nothing
+```
+
+New behaviour needs a test; a bug fix needs a test that failed before the fix. Add a line to `CHANGELOG.md` under `## [Unreleased]`.
+
+## After your PRs are merged
+
+Merged contributions are credited in release notes. Your merged pull requests across Neul Labs projects can be linked from a profile on [neul-labs/talent](https://github.com/neul-labs/talent), the Neul Labs talent hub. Ask questions in this repository's [Q&A discussions](https://github.com/neul-labs/stratafs/discussions/categories/q-a).
 
 If you'd like ongoing guidance while you contribute, see the [Open Source Mentorship Programme](https://github.com/orgs/neul-labs/discussions/1). The organization-wide [contributing guide](https://github.com/neul-labs/.github/blob/main/CONTRIBUTING.md) and [code of conduct](https://github.com/neul-labs/.github/blob/main/CODE_OF_CONDUCT.md) also apply.

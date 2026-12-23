@@ -454,7 +454,8 @@ mkdocs serve
 
 - **Issues** — [github.com/neul-labs/stratafs/issues](https://github.com/neul-labs/stratafs/issues)
 - **Discussions** — [github.com/neul-labs/stratafs/discussions](https://github.com/neul-labs/stratafs/discussions)
-- **Contributing guide** — [documentation/docs/contributing/development.md](documentation/docs/contributing/development.md)
+- **Contributing guide** — [CONTRIBUTING.md](CONTRIBUTING.md) (claiming issues, checks to run) and [documentation/docs/contributing/development.md](documentation/docs/contributing/development.md) (dev setup)
+- **Start here** — [good first issues](https://github.com/neul-labs/stratafs/issues?q=is%3Aissue+is%3Aopen+label%3A%22good+first+issue%22) and [help wanted](https://github.com/neul-labs/stratafs/issues?q=is%3Aissue+is%3Aopen+label%3A%22help+wanted%22). Each one names the files involved and says when it is done. Comment to claim.
 
 Pull requests welcome. For larger changes, open an issue first to align on the approach. Every PR runs the full test suite plus a Docker build in CI.
 

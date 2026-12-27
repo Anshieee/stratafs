@@ -18,6 +18,11 @@ func TestHTMLParserExtractsVisibleText(t *testing.T) {
 			want: "Tom & Jerry ’s",
 		},
 		{
+			name: "quoted greater-than signs stay inside attributes",
+			html: `<p title="a > b" data-note='x > y &amp; z'>Tom &amp; Jerry</p>`,
+			want: "Tom & Jerry",
+		},
+		{
 			name: "escaped markup remains visible",
 			html: "<p>&lt;strong&gt; &amp;lt;</p>",
 			want: "<strong> &lt;",

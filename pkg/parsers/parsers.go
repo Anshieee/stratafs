@@ -53,7 +53,7 @@ type HTMLParser struct{}
 
 var (
 	hiddenHTML = regexp.MustCompile(`(?is)<!--.*?-->|<script\b[^>]*>.*?</script\s*>|<style\b[^>]*>.*?</style\s*>|<noscript\b[^>]*>.*?</noscript\s*>`)
-	htmlTag    = regexp.MustCompile(`<[^>]*>`)
+	htmlTag    = regexp.MustCompile(`<(?:[^<>"']|"[^"]*"|'[^']*')*>`)
 )
 
 // Parse extracts text content from HTML files
